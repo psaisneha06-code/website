@@ -1,0 +1,14 @@
+body{
+    background-color: cream;
+    text-align: center;
+    font-size: Arial;
+    padding-top: 50px;
+}
+h1 {
+    color:red;
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
